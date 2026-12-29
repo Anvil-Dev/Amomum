@@ -1,0 +1,53 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.anvilcraft.resource.amomum.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AdvancementRewardsMixin",
+    "PlayerAdvancementsMixin",
+    "trigger.BeeNestDestroyedTriggerMixin",
+    "trigger.BlockItemInteractionTriggerMixin",
+    "trigger.BlockStateTriggerMixin",
+    "trigger.BredAnimalsTriggerMixin",
+    "trigger.BrewedPotionTriggerMixin",
+    "trigger.ChangeDimensionTriggerMixin",
+    "trigger.ChanneledLightningTriggerMixin",
+    "trigger.ConstructBeaconTriggerMixin",
+    "trigger.CuredZombieVillagerTriggerMixin",
+    "trigger.DefaultBlockInteractionTriggerMixin",
+    "trigger.DistanceTriggerMixin",
+    "trigger.EffectsChangedTriggerMixin",
+    "trigger.EnchantedItemTriggerMixin",
+    "trigger.EntityHurtPlayerTriggerMixin",
+    "trigger.FallAfterExplosionTriggerMixin",
+    "trigger.FishingRodHookedTriggerMixin",
+    "trigger.InventoryChangeTriggerMixin",
+    "trigger.ItemDurabilityTriggerMixin",
+    "trigger.ItemStackTriggerMixin",
+    "trigger.KilledByArrowTriggerMixin",
+    "trigger.KilledTriggerMixin",
+    "trigger.LevitationTriggerMixin",
+    "trigger.LightningStrikeTriggerMixin",
+    "trigger.LootTableTriggerMixin",
+    "trigger.PickedUpItemTriggerMixin",
+    "trigger.PlayerHurtEntityTriggerMixin",
+    "trigger.PlayerInteractTriggerMixin",
+    "trigger.PlayerTriggerMixin",
+    "trigger.RecipeCraftedTriggerMixin",
+    "trigger.RecipeUnlockedTriggerMixin",
+    "trigger.SpearMobsTriggerMixin",
+    "trigger.StartRidingTriggerMixin",
+    "trigger.SummonedEntityTriggerMixin",
+    "trigger.TameAnimalTriggerMixin",
+    "trigger.TargetBlockTriggerMixin",
+    "trigger.TradeTriggerMixin",
+    "trigger.UsedEnderEyeTriggerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

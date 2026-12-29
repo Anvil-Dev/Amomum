@@ -1,0 +1,13 @@
+{
+  "amomum.configuration.title": "Amomum",
+  "amomum.configuration.section.amomum.server.toml": "服务端设置",
+  "amomum.configuration.section.amomum.server.toml.title": "Amomum 服务端设置",
+  "amomum.configuration.enabled": "启用进度宏上下文注入",
+  "amomum.configuration.enabled.tooltip": "在进度触发奖励 mcfunction 时，将进度上下文转换为 NBT 作为宏输入传入。",
+  "amomum.configuration.include_full_entity_nbt": "附带完整实体 NBT",
+  "amomum.configuration.include_full_entity_nbt.tooltip": "序列化实体上下文时额外附带完整实体 NBT（位于 nbt 字段下）。",
+  "amomum.configuration.log_macro_instantiation_errors": "记录宏实例化失败日志",
+  "amomum.configuration.log_macro_instantiation_errors.tooltip": "当进度奖励的宏函数缺少参数或解析失败时输出带上下文信息的警告日志。",
+  "amomum.configuration.debug_log_context": "调试输出上下文 NBT",
+  "amomum.configuration.debug_log_context.tooltip": "在日志中打印每次传入进度奖励函数的完整上下文 NBT。"
+}

@@ -1,0 +1,13 @@
+{
+  "amomum.configuration.title": "Amomum",
+  "amomum.configuration.section.amomum.server.toml": "Server Settings",
+  "amomum.configuration.section.amomum.server.toml.title": "Amomum Server Settings",
+  "amomum.configuration.enabled": "Enable Advancement Macro Context",
+  "amomum.configuration.enabled.tooltip": "Pass advancement context NBT as macro arguments when executing advancement reward functions.",
+  "amomum.configuration.include_full_entity_nbt": "Include Full Entity NBT",
+  "amomum.configuration.include_full_entity_nbt.tooltip": "Attach full serialized entity NBT under the 'nbt' field when serializing entity contexts.",
+  "amomum.configuration.log_macro_instantiation_errors": "Log Macro Instantiation Errors",
+  "amomum.configuration.log_macro_instantiation_errors.tooltip": "Log a warning with advancement and function details when a reward macro function fails to instantiate.",
+  "amomum.configuration.debug_log_context": "Debug Log Context NBT",
+  "amomum.configuration.debug_log_context.tooltip": "Log the serialized NBT context passed into each advancement reward function."
+}
